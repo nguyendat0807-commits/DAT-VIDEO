@@ -1,0 +1,5 @@
+{
+  "name": "NBOX ACADEMY VIDEO APP",
+  "description": "Tạo video AI chuyên nghiệp về kiến trúc, nội thất và quy hoạch từ hình ảnh của bạn. NBOX VIDEO AI tự động tạo kịch bản, đề xuất prompt và render video nghệ thuật sử dụng mô hình Veo của Google.",
+  "requestFramePermissions": []
+}
